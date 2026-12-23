@@ -1,0 +1,14 @@
+{
+  "name": "osebni-skills",
+  "description": "Osebni skilli (zasebno, brez JCC)",
+  "owner": {
+    "name": "Kristijan"
+  },
+  "plugins": [
+    {
+      "name": "gmail-arhiviranje",
+      "source": "./plugins/gmail-arhiviranje",
+      "description": "Gmail (kristijan.vogrincic@gmail.com): ko arhiviraš mail ali urejava inbox ('arhiviraj', 'pospravi', 'zero inbox'), nit vedno označi s Finished ali ustrezno podoznako in jo odstrani iz INBOX."
+    }
+  ]
+}

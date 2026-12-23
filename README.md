@@ -13,5 +13,5 @@ plugins/<ime>/skills/<ime>/SKILL.md
 |---|---|
 | `gmail-arhiviranje` | Gmail: arhivirana nit vedno dobi oznako Finished |
 
-Objava: push na `main` = objava (claude.ai »Sync automatically«). `version` namenoma ni nastavljen.
+Objava: push na `main` = objava (claude.ai »Sync automatically«). **Ob vsaki spremembi skilla dvigni `version` v `plugin.json`.**
 Nov skill: mapa `plugins/<ime>/` + vrstica v `marketplace.json` in tej tabeli; pred pushem `claude plugin validate .`.

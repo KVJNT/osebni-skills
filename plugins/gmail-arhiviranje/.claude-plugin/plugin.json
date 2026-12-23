@@ -1,5 +1,6 @@
 {
   "name": "gmail-arhiviranje",
+  "version": "1.0.0",
   "description": "Gmail (kristijan.vogrincic@gmail.com): ko arhiviraš mail ali urejava inbox ('arhiviraj', 'pospravi', 'zero inbox'), nit vedno označi s Finished ali ustrezno podoznako in jo odstrani iz INBOX.",
   "author": {
     "name": "Kristijan"
